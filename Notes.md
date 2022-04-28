@@ -62,124 +62,36 @@ Do not usd umbrella terms, or one word that means more than one thing.
 Do not use umbrella terms that might have different definitions
 AVOID: contractions, humor, gender, or jargon
 
-0:52
+
 5. Introduction to Structured Writing
-57. Consistency in User Experience
+
 Structured and consistent writer =smoother UX. Ideally, the user will only need a few seconds before they understand your logic.
-
-0:03
-5. Introduction to Structured Writing
-58. Intuitive and Obvious User Experience
 Structured writing allows users an intuitive experience in reading documentation. AGAIN: If a user doesn't find their answer in a matter of seconds, they will give up.
-
-0:53
-5. Introduction to Structured Writing
-59. Ensuring Completeness of the Documentation
 Structured writing also helps the writer: if you need to make any changes to doc, you'll know exactly where to find them.
-
-0:46
-5. Introduction to Structured Writing
-60. Targeting Content to Various Audiences
 Software docs must no longer be in a book format because users now want a personalized experience.  Make sure docs provide clear seperation between different audiences or target roles. Devs don't want to read about admin and vice versa.
-
-1:26
-5. Introduction to Structured Writing
-60. Targeting Content to Various Audiences
 Avoid book formats because users want a personalized experience: an admin doesn't care about API; a developer doesn't care about admin functions. You MUST provide a clear separation between audiences.
-
-2:26
-5. Introduction to Structured Writing
-62. Increase Understandability of the Documentation
 Google recently updated their searches to find answers written in a structured format.
-
-0:58
-5. Introduction to Structured Writing
-62. Increase Understandability of the Documentation
 Something to keep in mind: No one WANTS to read software documentation. It's meant to solve problems.
 
-0:21
-5. Introduction to Structured Writing
-64. Common Information Types
-Most common information types are: concept, procedure, process, principal, fact, structure, and classification.
-
-0:03
-5. Introduction to Structured Writing
 64. Common Information Types
 Out of hundreds of information types, the seven most common are: concept, procedure, process, principal, fact, structure, and classification.
-
-0:54
-5. Introduction to Structured Writing
-65. DITA XML - a Standard for Structured Writing
 Modern tech writing is impossible w/o knowledge of XML (extensive markup language).
-
-3:56
-5. Introduction to Structured Writing
-65. DITA XML - a Standard for Structured Writing
 If you don't have any tools to work on structured writing, create them.
-
-1:54
-5. Introduction to Structured Writing
-65. DITA XML - a Standard for Structured Writing
 ***If you're looking for something consistent across all industries, look at DITA, or Darwin information type architecture. DITA allows tech writers to base any XML they need to make up on a standardized specification. It's popular globally in software doc. They took into consideration information types and found you only really need three:
 
 CONCEPT: allows you to provide conceptual types of information
-
 TASK: allows you to provide info in sequential steps to follow
-
 REFERENCE: allows you to bundle together different types of info
 
-1:28
-5. Introduction to Structured Writing
-65. DITA XML - a Standard for Structured Writing
 Depending on industry/company, you may have to create your own information or structure types.
-
-0:50
-5. Introduction to Structured Writing
-65. DITA XML - a Standard for Structured Writing
-Modern tech writing is impossible without knowledge of XML (extensive markup language)
-
-5:07
-5. Introduction to Structured Writing
-67. Structured Writing in Microsoft Word Environment
 Structured writing is about templates. Need a template for CONCEPT, TASK, and REFERENCE information types.
-
-0:53
-5. Introduction to Structured Writing
-67. Structured Writing in Microsoft Word Environment
 Microsoft Word is a nightmare for tech writers bc it doesn't handle/transform large volumes of text. ToC and tables can break easily.
 
-6:24
-5. Introduction to Structured Writing
-68. Details of the Topic Types in the MS Word Template
 In the steps section, you only want to explain the steps to achieve ONE GOAL. If you find yourself documenting more than 10 steps, then it's not a single topic. You need a new one.
-
-2:40
-5. Introduction to Structured Writing
-68. Details of the Topic Types in the MS Word Template
 Many users skip conceptual information, so it's important to provide an examples section that will give some a concrete understanding of concept.
-
-3:24
-5. Introduction to Structured Writing
-69. Structured Writing in GitHub Wiki
-Developers tend to prefer all information in one wiki page.
-
-1:16
-5. Introduction to Structured Writing
-69. Structured Writing in GitHub Wiki
-JIRA is one of the most well known project management softwares out there.
-
-4:06
-5. Introduction to Structured Writing
-69. Structured Writing in GitHub Wiki
 Developers prefer working on one long document as opposed to several short documents. Choice is yours. In wikis, you can make a unique URL to point to each section of a longer docu.
-
-1:18
-5. Introduction to Structured Writing
-69. Structured Writing in GitHub Wiki
 JIRA is one of the most famous project management softwares out there, which integrates well with wikis like GitHub.
 
-1:27
-5. Introduction to Structured Writing
 70. Details of the Topic Types in the GitHub Wiki Template
 Instructions for Wiki duco:
 
