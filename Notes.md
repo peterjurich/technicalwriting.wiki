@@ -1,216 +1,65 @@
-1:44
-1. Getting Started with Technical Writing
-16. Technical Writing Deliverables for Software
 Technical writers also show software developers the flaws in their product because if you can't describe how to do something, it must not be very intuitive.
 
-0:15
-1. Getting Started with Technical Writing
-16. Technical Writing Deliverables for Software
 Functional documentation explores and describes the object/product; task-oriented (TO) doc'n describes how to do specific tasks. Software technical writing will almost always be TO
 
-0:33
-2. Documentation in the Software Development World
-18. The Technical Writing Process
 Research/collect info>Write information dump>begin to sctructure a draft>present draft to stakeholders and get feedback>reflect feedback>prep final delivery>publish>collect customer feedback
 
-7:02
-3. Writing Software Documentation in GitHub using Markdown
-21. Writing Documentation Using GitHub Wiki
 MarkDown - a super simple markup language used by developers.
 
-0:27
-3. Writing Software Documentation in GitHub using Markdown
-21. Writing Documentation Using GitHub Wiki
 Major challenge for new tech writers is where to get started in the field.  GitHub is free to use. If you use it, you can send an online portfolio of tech writing work.
 
-5:07
-3. Writing Software Documentation in GitHub using Markdown
 24. Why Writing in GitHub?
 You can use GH to show you can write software documentation, but knowing the GH wiki is not enough. There are too many restrictions in this.
 
-2:23
-3. Writing Software Documentation in GitHub using Markdown
-24. Why Writing in GitHub?
 Without software documentation, you don't really have a software product.
 
-5:07
-3. Writing Software Documentation in GitHub using Markdown
-24. Why Writing in GitHub?
 GH Wiki is not preferred for tech writers because it is too simple, but it can be used to show off tech writing skills
 
-5:29
-3. Writing Software Documentation in GitHub using Markdown
 31. How to Create an Image in GitHub Wiki using Markdown
 Right click to copy image link to insert into Wiki
 
-5:03
-3. Writing Software Documentation in GitHub using Markdown
 31. How to Create an Image in GitHub Wiki using Markdown
 To keep things simple, do not create new branches in GitHub.
 
-1:46
-3. Writing Software Documentation in GitHub using Markdown
-31. How to Create an Image in GitHub Wiki using Markdown
-"Commit" means I approve that the image has become a part of my repo.
-
-1:29
-3. Writing Software Documentation in GitHub using Markdown
 31. How to Create an Image in GitHub Wiki using Markdown
 To create an image: 1. go to code; 2. upload and commit (?) the image; 3. copy the URL to that image; 4. insert reference to the image inside wiki.
 
-9:34
-4. Style Guide in Technical Writing (or Standards and Guidelines for Writing Docu)
-35. How to Use a Style Guide in Technical Writing
 When someone buys a product, they buy the company. TWs are the face of the company.
 
-8:13
-4. Style Guide in Technical Writing (or Standards and Guidelines for Writing Docu)
-35. How to Use a Style Guide in Technical Writing
 If customers do not find what they're looking for in a matter of seconds, they will go to next provider.
 
-6:34
-4. Style Guide in Technical Writing (or Standards and Guidelines for Writing Docu)
 35. How to Use a Style Guide in Technical Writing
-On a higher level, it's also determined by branding, or how the company expresses itself to the world. Also includes name and logo.
-
-4:26
-4. Style Guide in Technical Writing (or Standards and Guidelines for Writing Docu)
-35. How to Use a Style Guide in Technical Writing
+On a higher level, style guides also determined by branding, or how the company expresses itself to the world. Also includes name and logo.
 The style of your documentation is determined by the product and audience.
-
-9:29
-4. Style Guide in Technical Writing (or Standards and Guidelines for Writing Docu)
-35. How to Use a Style Guide in Technical Writing
 When customer buys a product, it buys the whole company. No one seperates the two; tech writers are face of company
-
-8:14
-4. Style Guide in Technical Writing (or Standards and Guidelines for Writing Docu)
-35. How to Use a Style Guide in Technical Writing
 If you do not provide the answer in a matter of seconds, people will just go to the next prover
-
-4:39
-4. Style Guide in Technical Writing (or Standards and Guidelines for Writing Docu)
-37. Why do we Needs Standards for Writing?
 You will likely be writing on a team w/at least 2 writers.
-
-0:17
-4. Style Guide in Technical Writing (or Standards and Guidelines for Writing Docu)
-37. Why do we Needs Standards for Writing?
 Standard style guide is important to match company brand to style.
-
-12:09
-4. Style Guide in Technical Writing (or Standards and Guidelines for Writing Docu)
-39. 3 Sample Style Guides
 Place condition before the statement: "If you want to proceed, click Next."
-
-12:04
-4. Style Guide in Technical Writing (or Standards and Guidelines for Writing Docu)
-39. 3 Sample Style Guides
 ALWAYS explain what before how: "To delete text, use backspace."
-
-11:13
-4. Style Guide in Technical Writing (or Standards and Guidelines for Writing Docu)
-39. 3 Sample Style Guides
 Use positive formulations: "Enter your name", not "Don't enter your name if you don't want our newsletter."
-
-1:46
-4. Style Guide in Technical Writing (or Standards and Guidelines for Writing Docu)
-39. 3 Sample Style Guides
 If no style guide, simply sit down with stakeholders and come up with a few simple rules.
-
-12:16
-4. Style Guide in Technical Writing (or Standards and Guidelines for Writing Docu)
-39. 3 Sample Style Guides
 Stick w/simple present tense
-
-12:14
-4. Style Guide in Technical Writing (or Standards and Guidelines for Writing Docu)
-39. 3 Sample Style Guides
-When in doubt, always use Google, dictionary, and colleagues.
-
-11:59
-4. Style Guide in Technical Writing (or Standards and Guidelines for Writing Docu)
-39. 3 Sample Style Guides
 Explain what before how and describe actions chronologically.
-
-11:49
-4. Style Guide in Technical Writing (or Standards and Guidelines for Writing Docu)
-39. 3 Sample Style Guides
 Always use active voice!
-
-10:08
-4. Style Guide in Technical Writing (or Standards and Guidelines for Writing Docu)
-39. 3 Sample Style Guides
 Writing concisely and eliminating unnecessary words are important for technical writers.
-
-2:23
-4. Style Guide in Technical Writing (or Standards and Guidelines for Writing Docu)
-40. Who Else Needs Rules for Writing?
 Reach out to other roles within co. and confirm style guides work for them, too.
-
-0:06
-4. Style Guide in Technical Writing (or Standards and Guidelines for Writing Docu)
-41. Results from Using a Style Guide
 Style guides achieve well-organized content, simplicity, conciseness, and preciseness.
-
-3:27
-4. Style Guide in Technical Writing (or Standards and Guidelines for Writing Docu)
-42. Structure in Writing
 Users tend to read docs on their phones, so tables need to be compatible or not used at all. But depends on the audience.
-
-5:17
-4. Style Guide in Technical Writing (or Standards and Guidelines for Writing Docu)
-42. Structure in Writing
 ******One of the biggest rules for newbies is: use bulleted list when order that info is consumed doesn't matter (i.e. just listing functions of a product); use numbered list when the order DOES matter (i.e. steps to parallel parking)
-
-3:18
-4. Style Guide in Technical Writing (or Standards and Guidelines for Writing Docu)
-42. Structure in Writing
 Tables do not work on mobile phones, so need to think about what info they'll contain and how it will be rendered.
-
-0:40
-4. Style Guide in Technical Writing (or Standards and Guidelines for Writing Docu)
-42. Structure in Writing
 Research shows that users are scared of a wall of text in software documentation. Spaces between direction will help users perceive and retain info.
-
-1:45
-4. Style Guide in Technical Writing (or Standards and Guidelines for Writing Docu)
-44. Simplicity
 Use positive formulations: always tell user what to do, not what not to do.
 
-1:17
-4. Style Guide in Technical Writing (or Standards and Guidelines for Writing Docu)
-45. Precision
 Documentation is often legally binding and should therefore be true. A company can be sued d/t incorrect documentation.
-
-0:39
-4. Style Guide in Technical Writing (or Standards and Guidelines for Writing Docu)
-46. Verb Choice: Can or May?
 'Can' or 'may'. Can stands for something possible for user or system; may is more vague.
-
-0:20
-4. Style Guide in Technical Writing (or Standards and Guidelines for Writing Docu)
-47. Verb Choice: Must/Must not/Should/Shouldn't/May
 Must = requirement
-
 Must not = prohibited
-
 Should = recommended
-
 Should not = not recommended
-
 May = optional; you can choose to do this or not
-
-0:12
-4. Style Guide in Technical Writing (or Standards and Guidelines for Writing Docu)
-49. Terminology
 Do not usd umbrella terms, or one word that means more than one thing.
-
-0:02
-4. Style Guide in Technical Writing (or Standards and Guidelines for Writing Docu)
-50. Consider in Addition
 Do not use umbrella terms that might have different definitions
-
 AVOID: contractions, humor, gender, or jargon
 
 0:52
