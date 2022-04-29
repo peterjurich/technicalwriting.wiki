@@ -105,64 +105,26 @@ Develop a user assistance asset (UA), or the docu, video, set of steps
 
 Publish UA asset
 
-8:16
+
 5. Introduction to Structured Writing
-71. Demo: How to Create and Use the Topic Types in the Wiki Page
 Terminology, features, and scope of documentation and different ways to address different parts of software are already discussed in learning to docu a seemingly simple calculator app.
 
-11:12
-6. The 12 Principles of Technical Writing
-73. Principles of Technical Writing
-Or become a content strategist or an architec if user assistance and software docu.
+An opportunity for TWs is researching and defining entire architectural constructs of org. Or become a content strategist or an architec if user assistance and software docu.
 
-11:05
-6. The 12 Principles of Technical Writing
-73. Principles of Technical Writing
-An opportunity for TWs is researching and defining entire architectural constructs of org.
-
-6:10
-6. The 12 Principles of Technical Writing
-73. Principles of Technical Writing
 Hard skills are expected of tech writers, but soft skills will make or break a career.
-
-7:16
-6. The 12 Principles of Technical Writing
-73. Principles of Technical Writing
 TW's must be willing to talk to customers: What problems are you facing with the product? Why did you purchase the product? What are they using it to achieve? What environment are they working in? What is the environment in which they consume your software? What are their information needs and preferences?
 
-6:20
-6. The 12 Principles of Technical Writing
-73. Principles of Technical Writing
 Questions to ask developers. Likely not part of final docu, but without it, you might have a hard time getting it right
-
 What are they developing?
-
 Why develop this functionality?
-
 Who wants this functionality?
-
 How was it developed?
 
-
-
-2:02
-6. The 12 Principles of Technical Writing
-73. Principles of Technical Writing
 ***Focus on the customer's needs, not the writing. It's a given that I'm a good communicator.
-
-0:58
-6. The 12 Principles of Technical Writing
-74. Principle #1: Decide Who are You Writing For
 Just describing the user interface (functional TW) is not going to get you very far. Once users familiarize themselves with the software, they will have completely different needs, which you can find out by knowing who your customers are. What devices are they using? Their age?
 
-1:00
-6. The 12 Principles of Technical Writing
-75. Principle #2: Identify the Information Needs
 Audience research includes researching information needs: what they are looking for and preferred method of learning.
 
-2:08
-6. The 12 Principles of Technical Writing
-76. Principle #3: Decide on the Style
 Deciding on style will include high level discussions with anyone directly involved in company branding. Be aligned in all areas so customer sees one voice for one company. The TW must facilitate these discussions and apply this style to all parts of product.
 
 2:26
