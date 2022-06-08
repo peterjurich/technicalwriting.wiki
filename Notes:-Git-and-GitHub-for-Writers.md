@@ -23,4 +23,13 @@ As you write and rewrite docu, you create new versions. It's important to keep o
 
 In version control, multiple users manage those versions as if they all had the same name. Can help manage multiple people working on the same doc from different locations.
 
-Instead of storing every version of a file, it stores the differences between versions.
+Instead of storing every version of a file, it stores the differences between versions, so it takes up less space.
+
+## Git Innovations
+Git manipulates using the file system, so file content changes with git commands.
+
+Separates commit and push, so marking a file stays local until you are ready to commit, or upload.
+
+Still, need a commercial platform for ease of use. GitHub is popular choice, but also Bitbucket, GitLab, and Beanstalk.
+
+# Getting Started with Git
