@@ -33,3 +33,8 @@ Separates commit and push, so marking a file stays local until you are ready to 
 Still, need a commercial platform for ease of use. GitHub is popular choice, but also Bitbucket, GitLab, and Beanstalk.
 
 # Getting Started with Git
+Contains a command line and a GUI (or Graphical User Interface)
+
+Command line gives you full power, and is not much less confusing than GUI. Most people end up using command line anyway, so this course uses it anyway.
+
+Text editors are recommended for Git. Macs usually come with Git in the form of Terminal.
