@@ -72,3 +72,10 @@ As you work with files in Git, they go through four stages
 2. **Staged**: You've marked a local change as something you'd like to commit and save in Git. You're pretty sure you'd like to keep the change. Use `git add` command.
 3. **Commit**: You have saved the file in Git. Each commit has a description to help you remember what changed. You definitely want to keep the change. `git commit`
 4. **Pushed**: File has been uploaded to Git server (or GitHub) for others to access. You'd like others to see the changes. `git push`
+
+Git treats text and binary (images, audio, video) files the same.
+
+## Adding files to a repository
+
+
+
