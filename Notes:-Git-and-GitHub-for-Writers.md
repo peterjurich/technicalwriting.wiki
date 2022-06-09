@@ -48,3 +48,27 @@ You can create a repo in Git, then "push" to GitHub, but it's easier to create i
 
 Once a repo is created, GitHub shows you its path in the Code button.
 
+# Command Line
+This course uses Unix commands:
+* **pwd** (print working directory) tells you what folder you are in
+* **ls** (list) tells you what files are in current folder
+* **cd** (change directory) moves you to a new folder; type .. for one directory up and ~ to go to home directory
+* **mkdir** (make directory) creates a new folder
+
+## Command Line Shortcuts
+* **Tab** fills in the rest of the name.
+* **Up arrow** repeats previous command
+* **Several up arrows** go through history of commands
+* **Down arrow** goes forward in command line history
+
+## Example git commands
+* git config --list
+* git config --global user.name "Peter Jurich"
+* git commit -m "Marketing changes"
+
+# Git Concepts
+As you work with files in Git, they go through four stages
+1. **Unstaged**: You've made a local change to a file (including added/deleted a file). You've made a change you're not sure you want to keep.
+2. **Staged**: You've marked a local change as something you'd like to commit and save in Git. You're pretty sure you'd like to keep the change. Use `git add` command.
+3. **Commit**: You have saved the file in Git. Each commit has a description to help you remember what changed. You definitely want to keep the change. `git commit`
+4. **Pushed**: File has been uploaded to Git server (or GitHub) for others to access. You'd like others to see the changes. `git push`
