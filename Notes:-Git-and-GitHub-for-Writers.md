@@ -38,3 +38,13 @@ Contains a command line and a GUI (or Graphical User Interface)
 Command line gives you full power, and is not much less confusing than GUI. Most people end up using command line anyway, so this course uses it anyway.
 
 Text editors are recommended for Git. Macs usually come with Git in the form of Terminal.
+
+# Getting Started with GitHub
+A way to host content remotely and allow other users to read/write versions
+
+A repository (or repo) holds a directory structure (so folders) with files. They contain not just current versions, but old versions, too. Exist both remotely and locally.
+
+You can create a repo in Git, then "push" to GitHub, but it's easier to create in GH, then "clone" it locally. To clone, you need the README file, which is basically the docu for the repo.
+
+Once a repo is created, GitHub shows you its path in the Code button.
+
